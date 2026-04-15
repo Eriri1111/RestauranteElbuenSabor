@@ -11,7 +11,6 @@ package com.mycompany.restauranteelbuensabor;
 public class Utilidades {
 public static double calcular(double pr,double cn,double dc,double iv,double pp,int ni,boolean ap){
 double res=0;double tmp=0;double aux2=0;
-// calcula el resultado
 res=pr*cn;
 if(dc>0){res=res-(res*dc);}
 tmp=res*iv;res=res+tmp;
