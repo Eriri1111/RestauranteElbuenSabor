@@ -15,7 +15,6 @@ res=pr*cn;
 if(dc>0){res=res-(res*dc);}
 tmp=res*iv;res=res+tmp;
 if(ap){res=res+(res*pp);}
-// imprime restaurante
 System.out.println("RESTAURANTE EL BUEN SABOR - calculo aplicado");
 aux2=res;
 return aux2;}
